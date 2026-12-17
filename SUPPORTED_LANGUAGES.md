@@ -288,7 +288,7 @@ jsx (queries only)[^jsx] | unstable | `HFIJ `
 [teal](https://github.com/euclidianAce/tree-sitter-teal) | unstable | `HFIJL`
 [templ](https://github.com/vrischmann/tree-sitter-templ) | unstable | `HF J `
 [tera](https://github.com/uncenter/tree-sitter-tera) | unstable | `H  J `
-[terraform](https://github.com/MichaHoffmann/tree-sitter-hcl) | unstable | `HFIJ `
+[terraform](https://github.com/tree-sitter-grammars/tree-sitter-hcl) | unstable | `HFIJ `
 [textproto](https://github.com/PorterAtGoogle/tree-sitter-textproto) | unstable | `HFIJ `
 [thrift](https://github.com/tree-sitter-grammars/tree-sitter-thrift) | unstable | `HFIJL`
 [tiger](https://github.com/ambroisie/tree-sitter-tiger) | unstable | `HFIJL`

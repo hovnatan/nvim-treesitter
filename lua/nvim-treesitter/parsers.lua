@@ -2017,7 +2017,7 @@ return {
     install_info = {
       location = 'dialects/terraform',
       revision = '64ad62785d442eb4d45df3a1764962dafd5bc98b',
-      url = 'https://github.com/MichaHoffmann/tree-sitter-hcl',
+      url = 'https://github.com/tree-sitter-grammars/tree-sitter-hcl',
     },
     requires = { 'hcl' },
     tier = 2,
